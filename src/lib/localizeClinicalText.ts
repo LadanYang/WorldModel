@@ -54,6 +54,58 @@ const exactText: Record<string, string> = {
     "Diagnostic actions mainly narrow uncertainty and are not modeled as direct therapeutic benefit.",
   "用药类动作保留安全边界，肾功、电解质、出血风险和依从性需并列核查":
     "Medication-related actions retain safety boundaries; renal function, electrolytes, bleeding risk, and adherence remain parallel review items.",
+  "真实效果受基线 LDL-C、肝肌酶安全性与依从性影响":
+    "Actual effect is influenced by baseline LDL-C, liver/muscle enzyme safety, and adherence.",
+  "需结合既往降脂强度、费用可及性和 LDL-C 复测结果":
+    "Prior lipid-lowering intensity, cost/accessibility, and repeat LDL-C results need to be reviewed together.",
+  "出血史、胃肠风险、PCI 时间窗和合并抗凝会改变净效应":
+    "Bleeding history, gastrointestinal risk, PCI timing, and concurrent anticoagulation may change the net effect.",
+  "低血压、缓慢心律、支气管痉挛和心衰状态需同步核查":
+    "Hypotension, bradyarrhythmia, bronchospasm, and heart-failure status need parallel review.",
+  "血钾、肌酐变化和低血压风险会影响可行性":
+    "Potassium, creatinine changes, and hypotension risk may affect feasibility.",
+  "单次结果无法替代动态观察，采样时间影响解释":
+    "A single result cannot replace serial observation, and sampling time affects interpretation.",
+  "CTA 可解释性受钙化、心率和图像质量影响":
+    "CTA interpretability is affected by calcification, heart rate, and image quality.",
+  "观察本身不是病因处理，需结合后续检查结果":
+    "Observation itself is not causal treatment and needs to be interpreted with subsequent test results.",
+  "血压、肌酐、血钾和 ACEI 洗脱时间影响可行性":
+    "Blood pressure, creatinine, potassium, and ACEI washout timing affect feasibility.",
+  "急性失代偿、低血压或缓慢心律时净效应会改变":
+    "Acute decompensation, hypotension, or bradyarrhythmia may change the net effect.",
+  "高钾血症和 eGFR 边界会显著影响安全性":
+    "Hyperkalemia and eGFR boundaries may substantially affect safety.",
+  "容量状态、eGFR、酮症风险和感染风险需同步核查":
+    "Volume status, eGFR, ketosis risk, and infection risk need parallel review.",
+  "过度利尿会引入肾功、电解质和低血压风险":
+    "Excessive diuresis may introduce renal-function, electrolyte, and hypotension risk.",
+  "结果滞后会影响对容量状态的实时判断":
+    "Delayed results may affect real-time assessment of volume status.",
+  "家庭称重频率和设备一致性影响数据质量":
+    "Home weighing frequency and device consistency affect data quality.",
+  "检查间隔、操作者差异和负荷状态会影响结果":
+    "Testing interval, operator variation, and loading status may affect results.",
+  "机械瓣、中重度二尖瓣狭窄、肾功和出血史会改变路径":
+    "Mechanical valves, moderate-to-severe mitral stenosis, renal function, and bleeding history may change the pathway.",
+  "监测频率和近期饮食/合并用药会影响解释":
+    "Monitoring frequency, recent diet, and concomitant medications affect interpretation.",
+  "消化道出血史、跌倒风险和合并抗血小板资料可能缺失":
+    "Gastrointestinal bleeding history, fall risk, and antiplatelet co-therapy data may be missing.",
+  "低血压、心衰类型和传导阻滞影响可行性":
+    "Hypotension, heart-failure phenotype, and conduction block affect feasibility.",
+  "左房大小、病程长短、围术期风险和复发概率需核查":
+    "Left atrial size, disease duration, peri-procedural risk, and recurrence probability need review.",
+  "监测时长不足会低估阵发性房颤":
+    "Insufficient monitoring duration may underestimate paroxysmal AF.",
+  "年龄、体位性低血压、肾功和电解质会影响目标边界":
+    "Age, orthostatic hypotension, renal function, and electrolytes affect target boundaries.",
+  "设备校准、测量姿势和记录频率影响可靠性":
+    "Device calibration, measurement posture, and recording frequency affect reliability.",
+  "胃肠反应、eGFR、酮症风险和既往用药需核查":
+    "Gastrointestinal reactions, eGFR, ketosis risk, and prior medication history need review.",
+  "自报数据偏倚和记录中断会影响模拟稳定性":
+    "Self-report bias and interrupted records may affect simulation stability.",
 };
 
 const phraseText: Array<[string, string]> = [

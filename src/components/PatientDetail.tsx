@@ -137,17 +137,17 @@ export function PatientDetail({ patient, onBack }: PatientDetailProps) {
         </header>
 
         <Tabs value={mode} onValueChange={(value) => setMode(value as DetailMode)}>
-          <div className="flex items-center justify-between">
-            <TabsList>
-              <TabsTrigger value="quick">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <TabsList className="h-auto flex-wrap justify-start">
+              <TabsTrigger value="quick" className="h-9 whitespace-normal">
                 <Stethoscope className="mr-2 h-4 w-4" />
                 {t("quickRound")}
               </TabsTrigger>
-              <TabsTrigger value="deep">
+              <TabsTrigger value="deep" className="h-9 whitespace-normal">
                 <Microscope className="mr-2 h-4 w-4" />
                 {t("deepAnalysis")}
               </TabsTrigger>
-              <TabsTrigger value="simulate">
+              <TabsTrigger value="simulate" className="h-9 whitespace-normal">
                 <BarChart3 className="mr-2 h-4 w-4" />
                 {t("scenarioSimulation")}
               </TabsTrigger>

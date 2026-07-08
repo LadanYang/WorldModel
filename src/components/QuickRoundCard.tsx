@@ -60,7 +60,7 @@ export function QuickRoundCard({
         </CardTitle>
       </CardHeader>
       <CardContent>
-        <div className="grid grid-cols-[1fr_1.25fr_1fr] gap-5">
+        <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)_minmax(0,1fr)] gap-5">
           <section className="rounded-lg border border-sky-100 bg-sky-50/60 p-4">
             <div className="mb-4 flex items-center justify-between">
               <div>
@@ -143,18 +143,32 @@ export function QuickRoundCard({
               </div>
             </div>
 
-            <div className="grid grid-cols-3 gap-2">
-              <Button type="button" variant="outline" onClick={onShowTimeline}>
+            <div className="grid grid-cols-1 gap-2 xl:grid-cols-3">
+              <Button
+                type="button"
+                variant="outline"
+                onClick={onShowTimeline}
+                className="h-auto min-h-9 w-full whitespace-normal px-2 py-2 text-center leading-tight"
+              >
                 <LineChart className="h-4 w-4" />
-                {t("viewTimeline")}
+                <span className="min-w-0 break-words">{t("viewTimeline")}</span>
               </Button>
-              <Button type="button" onClick={onOpenSimulation}>
+              <Button
+                type="button"
+                onClick={onOpenSimulation}
+                className="h-auto min-h-9 w-full whitespace-normal px-2 py-2 text-center leading-tight"
+              >
                 <ClipboardCheck className="h-4 w-4" />
-                {t("enterSimulation")}
+                <span className="min-w-0 break-words">{t("enterSimulation")}</span>
               </Button>
-              <Button type="button" variant={reviewed ? "secondary" : "outline"} onClick={onToggleReviewed}>
+              <Button
+                type="button"
+                variant={reviewed ? "secondary" : "outline"}
+                onClick={onToggleReviewed}
+                className="h-auto min-h-9 w-full whitespace-normal px-2 py-2 text-center leading-tight"
+              >
                 <CheckCircle2 className="h-4 w-4" />
-                {reviewed ? t("reviewed") : t("clinicianReviewed")}
+                <span className="min-w-0 break-words">{reviewed ? t("reviewed") : t("clinicianReviewed")}</span>
               </Button>
             </div>
           </section>

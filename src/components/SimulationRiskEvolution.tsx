@@ -127,6 +127,69 @@ const planStyles: Record<PlanKey, { labelZh: string; labelEn: string; strokeWidt
   best: { labelZh: "最佳方案", labelEn: "Best plan", strokeWidth: 4, opacity: 1 },
 };
 
+const actionLabelEn: Record<string, string> = {
+  "高强度他汀用药复核（阿托伐他汀 / 瑞舒伐他汀）": "High-intensity statin review (atorvastatin / rosuvastatin)",
+  "依折麦布 / PCSK9 抑制剂适用性核查": "Ezetimibe / PCSK9 inhibitor suitability review",
+  "抗血小板方案复核（阿司匹林 / P2Y12）": "Antiplatelet regimen review (aspirin / P2Y12)",
+  "β受体阻滞剂适用性核查（心率 / 血压）": "Beta-blocker suitability review (heart rate / blood pressure)",
+  "ACEI / ARB 用药适用性核查（高血压 / 糖尿病）": "ACEI / ARB suitability review (hypertension / diabetes)",
+  "复查 hs-cTnI + ECG": "Repeat hs-cTnI + ECG",
+  "补充冠脉 CTA / 缺血评估信息": "Add coronary CTA / ischemia assessment information",
+  "入院观察与连续监测": "Inpatient observation and continuous monitoring",
+  "ARNI / ACEI / ARB 用药适用性核查": "ARNI / ACEI / ARB suitability review",
+  "循证 β受体阻滞剂适用性核查": "Evidence-based beta-blocker suitability review",
+  "MRA 适用性核查（血钾 / 肾功）": "MRA suitability review (potassium / renal function)",
+  "SGLT2 抑制剂适用性核查（达格列净 / 恩格列净）": "SGLT2 inhibitor suitability review (dapagliflozin / empagliflozin)",
+  "袢利尿剂与容量状态复核": "Loop diuretic and volume-status review",
+  "复查肾功 / 电解质": "Repeat renal function / electrolytes",
+  远程体重监测: "Remote weight monitoring",
+  心超复查: "Repeat echocardiography",
+  "DOAC / 华法林抗凝方案复核": "DOAC / warfarin anticoagulation review",
+  "INR / 肾功监测": "INR / renal-function monitoring",
+  出血风险评估: "Bleeding-risk assessment",
+  "心率控制药物复核（β阻滞剂 / 地尔硫卓）": "Rate-control medication review (beta-blocker / diltiazem)",
+  "节律控制 / 消融适用性核查": "Rhythm-control / ablation suitability review",
+  房颤负荷评估: "AF burden assessment",
+  "ARB / ACEI / CCB / 噻嗪类组合复核": "ARB / ACEI / CCB / thiazide combination review",
+  "动态血压 / 家庭血压监测": "Ambulatory / home blood-pressure monitoring",
+  "SGLT2 / GLP-1RA 心肾代谢风险复核": "SGLT2 / GLP-1RA cardio-renal-metabolic risk review",
+  "体重 / 运动 / 睡眠连续记录": "Continuous weight / exercise / sleep recording",
+};
+
+const evidenceTextEn: Record<string, string> = {
+  "慢性冠脉疾病二级预防与 ACS 后强化降脂研究": "Chronic coronary disease secondary prevention and post-ACS intensive lipid-lowering evidence",
+  "IMPROVE-IT 与 FOURIER 等强化 LDL-C 管理研究": "IMPROVE-IT and FOURIER evidence for intensified LDL-C management",
+  "冠脉疾病抗栓二级预防与 PCI 后随访共识": "Coronary thrombosis secondary prevention and post-PCI follow-up consensus",
+  "心梗后、心绞痛症状控制与心率管理证据": "Post-MI, angina symptom control, and heart-rate management evidence",
+  "冠心病合并高血压、糖尿病或肾脏风险的长期管理证据": "Long-term evidence for coronary disease with hypertension, diabetes, or kidney risk",
+  "胸痛分层常用心肌标志物动态与心电图联合评估": "Chest-pain stratification with serial biomarkers and ECG",
+  "胸痛与冠脉解剖/功能分层公开指南路径": "Open clinical pathways for chest-pain and coronary anatomy/function stratification",
+  "高关注急性症状场景下的连续观察与再评估路径": "Continuous observation pathway for high-attention acute symptoms",
+  "2022 AHA/ACC/HFSA 心衰指南框架": "2022 AHA/ACC/HFSA heart-failure guideline framework",
+  "HFrEF 长期药物治疗证据与心率控制研究": "HFrEF long-term pharmacotherapy and heart-rate control evidence",
+  "心衰矿物皮质激素受体拮抗剂长期获益证据": "Long-term benefit evidence for mineralocorticoid receptor antagonists in heart failure",
+  "DAPA-HF、EMPEROR 与糖尿病心肾风险研究": "DAPA-HF, EMPEROR, and cardio-renal metabolic evidence",
+  "心衰淤血控制与容量评估临床路径": "Heart-failure congestion control and volume assessment pathway",
+  "心衰药物调整与利尿期间安全监测路径": "Safety monitoring pathway during HF medication and diuretic adjustment",
+  "心衰随访中体重与症状连续监测经验": "Weight and symptom tracking in heart-failure follow-up",
+  "LVEF、结构和瓣膜状态用于心衰分层与复核": "LVEF, structure, and valve-state review for heart-failure stratification",
+  "2023 ACC/AHA/ACCP/HRS 房颤指南与 DOAC 研究": "2023 ACC/AHA/ACCP/HRS AF guideline and DOAC evidence",
+  "华法林 TTR 与 DOAC 肾功能剂量核查路径": "Warfarin TTR and DOAC renal-dose review pathway",
+  "抗凝净获益需与出血风险并列评估": "Net anticoagulation benefit should be assessed with bleeding risk",
+  "房颤心率控制路径与症状负荷管理研究": "AF rate-control pathway and symptom-burden management evidence",
+  "症状性房颤节律控制与部分人群导管消融研究": "Symptomatic AF rhythm-control and selected-population ablation evidence",
+  "动态心电/可穿戴监测用于房颤负荷与症状关联判断": "Ambulatory ECG / wearable monitoring for AF burden and symptom linkage",
+  "SPRINT、JNC/WHO/Cochrane 高血压药物证据": "SPRINT, JNC/WHO/Cochrane hypertension pharmacotherapy evidence",
+  "院外血压用于识别白大衣、隐匿性和夜间高血压": "Out-of-office BP for white-coat, masked, and nocturnal hypertension",
+  "ADA 2025 心血管风险管理与 SGLT2/GLP-1RA 研究": "ADA 2025 cardiovascular risk management and SGLT2/GLP-1RA evidence",
+  "生活方式变量是心血管风险模型的重要外部状态": "Lifestyle variables as external states in cardiovascular risk models",
+};
+
+function localizeSimulationText(text: string, language: "zh" | "en") {
+  if (language === "zh") return text;
+  return actionLabelEn[text] ?? evidenceTextEn[text] ?? localizeClinicalText(text, language);
+}
+
 function parseInterval(interval: string) {
   const values = interval.match(/\d+/g)?.map(Number) ?? [0, 0];
   return { low: values[0] ?? 0, high: values[1] ?? values[0] ?? 0 };
@@ -412,7 +475,7 @@ export function SimulationRiskEvolution({ patient, result }: SimulationRiskEvolu
               <div className="mt-3 flex flex-wrap gap-2">
                 {result.best.selectedActions.map((action) => (
                   <Badge key={action} variant="low">
-                    {localizeClinicalText(action, language)}
+                    {localizeSimulationText(action, language)}
                   </Badge>
                 ))}
               </div>
@@ -423,7 +486,7 @@ export function SimulationRiskEvolution({ patient, result }: SimulationRiskEvolu
                 <div className="flex flex-wrap gap-2">
                   {result.best.evidenceReview.map((item) => (
                     <Badge key={item} variant="secondary">
-                      {localizeClinicalText(item, language)}
+                      {localizeSimulationText(item, language)}
                     </Badge>
                   ))}
                 </div>
